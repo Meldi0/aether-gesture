@@ -1,0 +1,6 @@
+{
+  "name": "Aether Gesture",
+  "description": "Real-time AI hand tracking visual experience with atmospheric rain, floating 3D heart, and dynamic disco lighting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-display), system-ui, sans-serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --font-mono: var(--font-mono), monospace;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #09090d;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.studio-ambient-bg {
+  background:
+    radial-gradient(circle at 22% 24%, rgba(225, 29, 72, 0.14), transparent 44%),
+    radial-gradient(circle at 78% 28%, rgba(56, 189, 248, 0.12), transparent 46%),
+    radial-gradient(circle at 50% 82%, rgba(168, 85, 247, 0.12), transparent 50%),
+    linear-gradient(180deg, #09090d 0%, #0d0f17 100%);
+}
